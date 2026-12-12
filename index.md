@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Five More Minutes — Alarm
+title: "Five More Minutes: Loud Alarm"
 ---
 
 <section class="hero">
   <p class="hero-eyebrow">iOS App</p>
   <h1>No. Get up.</h1>
-  <p class="hero-sub">Five More Minutes is the alarm clock that doesn't take "five more minutes" for an answer. Snooze it and the next puzzle gets harder. Miss one and your streak resets.</p>
+  <p class="hero-sub">Five More Minutes is the alarm clock that doesn't take "five more minutes" for an answer. Stop it without solving the puzzle and it rings again a minute later.</p>
   <div class="cta-group">
-    <a class="btn-primary" href="#">Download on the App Store</a>
+    <a class="btn-primary" href="https://apps.apple.com/app/id6791863580">Download on the App Store</a>
     <a class="btn-secondary" href="mailto:whizb.apps@gmail.com">Contact Support</a>
   </div>
 </section>
@@ -20,7 +20,7 @@ title: Five More Minutes — Alarm
       <div class="feature-card">
         <div class="feature-icon">🔢</div>
         <h3>Math problems</h3>
-        <p>No tap-to-dismiss. Solve it first. Nothing brutal — just enough friction to make sure the lights are on upstairs.</p>
+        <p>No tap-to-dismiss. Solve it first. Nothing brutal, just enough friction to make sure the lights are on upstairs.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">⌨️</div>
@@ -30,7 +30,7 @@ title: Five More Minutes — Alarm
       <div class="feature-card">
         <div class="feature-icon">🧠</div>
         <h3>Memory sequences</h3>
-        <p>Watch it, repeat it. Your brain either wakes up for this one or it doesn't — there's no faking it.</p>
+        <p>Watch it, repeat it. Your brain either wakes up for this one or it doesn't. There's no faking it.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🚶</div>
@@ -40,7 +40,7 @@ title: Five More Minutes — Alarm
       <div class="feature-card">
         <div class="feature-icon">🔇</div>
         <h3>Rings through Silent and Focus</h3>
-        <p>Built on Apple's AlarmKit, so it uses the system alarm infrastructure — not a notification that's easy to sleep through.</p>
+        <p>Built on Apple's AlarmKit, so it's a real alarm, not a notification that's easy to sleep through.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">📈</div>
