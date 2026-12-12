@@ -9,7 +9,7 @@ title: "Five More Minutes: Loud Alarm"
   <p class="hero-sub">Five More Minutes is the alarm clock that doesn't take "five more minutes" for an answer. Stop it without solving the puzzle and it rings again a minute later.</p>
   <div class="cta-group">
     <a class="btn-primary" href="https://apps.apple.com/app/id6791863580">Download on the App Store</a>
-    <a class="btn-secondary" href="mailto:whizb.apps@gmail.com">Contact Support</a>
+    <a class="btn-secondary" href="mailto:hello@whizbangapps.dev">Contact Support</a>
   </div>
 </section>
 

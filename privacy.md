@@ -74,5 +74,5 @@ title: "Five More Minutes: Privacy Policy"
   <p>If this policy changes, the new version will be posted at this address with a new "Last updated" date.</p>
 
   <h2>Contact</h2>
-  <p>Questions? Email <a href="mailto:whizb.apps@gmail.com">whizb.apps@gmail.com</a>.</p>
+  <p>Questions? Email <a href="mailto:hello@whizbangapps.dev">hello@whizbangapps.dev</a>.</p>
 </div>

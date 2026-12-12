@@ -7,7 +7,7 @@ title: "Five More Minutes: Support"
   <h1>Support</h1>
   <p class="updated">We read every message.</p>
 
-  <p>Email <a href="mailto:whizb.apps@gmail.com">whizb.apps@gmail.com</a> and we'll get back to you. If something is going wrong, telling us your device, your iOS version and what you were doing when it happened saves a round trip.</p>
+  <p>Email <a href="mailto:hello@whizbangapps.dev">hello@whizbangapps.dev</a> and we'll get back to you. If something is going wrong, telling us your device, your iOS version and what you were doing when it happened saves a round trip.</p>
 
   <h2>Common questions</h2>
 
@@ -39,5 +39,5 @@ title: "Five More Minutes: Support"
   <p>We don't collect any data about you. Version 1.0 showed ads from Google; version 1.1 and later has none. The full policy is on the <a href="{{ '/privacy' | relative_url }}">privacy page</a>.</p>
 
   <h2>Contact</h2>
-  <p>Email <a href="mailto:whizb.apps@gmail.com">whizb.apps@gmail.com</a>.</p>
+  <p>Email <a href="mailto:hello@whizbangapps.dev">hello@whizbangapps.dev</a>.</p>
 </div>
